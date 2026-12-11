@@ -1,0 +1,158 @@
+@font-face {
+  font-family: "Newsreader";
+  src: url("../vendor/fonts/newsreader-latin-standard-normal.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("../vendor/fonts/newsreader-latin-standard-italic.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Figtree";
+  src: url("../vendor/fonts/figtree-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../vendor/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* surfaces */
+  --bg: #ffffff;
+  --surface: #f5f3f1;
+  --surface-2: #ece9e5;
+  --card: #ffffff;
+  --overlay: rgba(17, 17, 17, 0.45);
+
+  /* ink */
+  --ink: #111111;
+  --ink-2: rgba(17, 17, 17, 0.64);
+  --ink-3: rgba(17, 17, 17, 0.46);
+  --line: rgba(17, 17, 17, 0.1);
+  --line-2: rgba(17, 17, 17, 0.16);
+  --edge: rgba(17, 17, 17, 0.1);
+  /* night sky for space illustrations: dark in both themes */
+  --night: #14181f;
+
+  /* actions */
+  --primary: #111111;
+  --primary-ink: #ffffff;
+  --primary-edge: #000000;
+
+  /* states */
+  --success: #12843b;
+  --success-bright: #29cc57;
+  --success-tint: #e8f8ed;
+  --success-edge: #bfe9cc;
+  --error: #c9353a;
+  --error-tint: #fdeeee;
+  --error-edge: #f5c9ca;
+  --select: #3358e6;
+  --select-tint: #eef2ff;
+  --select-edge: #c3cffb;
+  --warn: #b26b00;
+  --warn-tint: #fff5e0;
+
+  /* diagram palette */
+  --blue: #456dff;
+  --blue-soft: #e3e9ff;
+  --coral: #ff6b4a;
+  --coral-soft: #ffe7e0;
+  --teal: #1fa594;
+  --teal-soft: #daf3ef;
+  --amber: #ffb020;
+  --amber-soft: #fff1d4;
+  --violet: #8b5cf6;
+  --violet-soft: #ede5ff;
+  --pink: #ec4899;
+  --pink-soft: #fde4f1;
+  --grid: rgba(17, 17, 17, 0.07);
+  --axis: rgba(17, 17, 17, 0.55);
+
+  /* type */
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* shape */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 9999px;
+  --shadow-soft: 0 4px 14px rgba(17, 17, 17, 0.06);
+  --shadow-pop: 0 18px 48px rgba(17, 17, 17, 0.16);
+
+  /* motion */
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 150ms;
+  --t: 240ms;
+  --t-slow: 420ms;
+
+  /* layout */
+  --page: 1180px;
+  --prose: 640px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --header-h: 64px;
+}
+
+:root:not([data-theme="light"]) {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #101010;
+  --surface-2: #212121;
+  --card: #151515;
+  --overlay: rgba(0, 0, 0, 0.75);
+  --ink: #f3f3f3;
+  --night: #090b0f;
+  --ink-2: #c2c2c2;
+  --ink-3: #a0a0a0;
+  --line: #303030;
+  --line-2: #505050;
+  --edge: #252525;
+  --primary: #f2f2f2;
+  --primary-ink: #101010;
+  --primary-edge: #929292;
+  --success: #57d38c;
+  --success-tint: #10261a;
+  --success-edge: #376747;
+  --error: #ff8085;
+  --error-tint: #2b1518;
+  --error-edge: #79464c;
+  --select: #8ea6ff;
+  --select-tint: #181e32;
+  --select-edge: #546398;
+  --warn: #f5c062;
+  --warn-tint: #2b200f;
+  --blue: #7f9cff;
+  --blue-soft: #1c243c;
+  --coral: #ff8f73;
+  --coral-soft: #32221e;
+  --teal: #4cc9b7;
+  --teal-soft: #152b28;
+  --amber: #f5c050;
+  --amber-soft: #2c2516;
+  --violet: #ab8fff;
+  --violet-soft: #261f34;
+  --pink: #f07ab8;
+  --pink-soft: #301e29;
+  --grid: rgba(255, 255, 255, 0.10);
+  --axis: #aaaaaa;
+  --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-pop: 0 18px 48px rgba(0, 0, 0, 0.6);
+}
