@@ -208,7 +208,9 @@ function materiaCatalog(params = new URLSearchParams(), preview = false) {
   }
   const level=selector('Dificultad',[['','Todas'],...LEVELS.map(n=>[n,n])],'nivel');
   const rama=campo ? selector('Rama',[['','Todas las ramas'],...ramas.map(r=>[r.id,r.nombre])],'rama') : null;
-  const sections = new Map(materias.map(name=>[name,[]]));
+  const prioritarias=campo?.id==='medicina' ? campo.materias : [];
+  const ordenMaterias=[...new Set([...prioritarias,...materias])];
+  const sections = new Map(ordenMaterias.map(name=>[name,[]]));
   for(const c of courses) {
     if(campo && !perteneceAlArea(c,campo)) continue;
     if(eligible && !eligible.has(c.id)) continue;
@@ -223,7 +225,7 @@ function materiaCatalog(params = new URLSearchParams(), preview = false) {
         ...(c.palabrasClave || []),...areas,...ramasDelCurso,...(branchNames.get(c.id) || []),...lessonsOf(c).map(l=>l.title)].join(' ')));
     }
   }
-  const available=materias.filter(name=>sections.get(name).length);
+  const available=ordenMaterias.filter(name=>sections.get(name).length);
   const area=selector('Materia',[['','Todas las materias'],...available.map(n=>[claveMateria(n),n])],'materia');
   for(const group of sections.values()) group.sort((a,b)=>LEVELS.indexOf(a.level)-LEVELS.indexOf(b.level) || a.title.localeCompare(b.title,'es',{numeric:true}));
   function render(change = false) {
@@ -238,11 +240,15 @@ function materiaCatalog(params = new URLSearchParams(), preview = false) {
       history.replaceState(null,'',location.pathname+(updated.size?'?'+updated:''));
     }
     const nodes=[];
-    let total=0;
+    let total=0, inicioRelacionadas=false;
     for(const [name,group] of sections) {
       if(subject && claveMateria(name)!==subject) continue;
       const matches=group.filter(c=>(!difficulty || c.level===difficulty) && (!elegida || vinculadoARama(c,elegida)) && terms.every(t=>searchIndex.get(c.id).includes(t)));
       if(!matches.length) continue;
+      if(prioritarias.length && !prioritarias.includes(name) && !inicioRelacionadas){
+        nodes.push(h('h2.catalog-relacionadas','Materias relacionadas con medicina'));
+        inicioRelacionadas=true;
+      }
       total+=matches.length;
       const show=preview ? matches.slice(0,4) : matches;
       const more=new URLSearchParams({materia:claveMateria(name)});
@@ -264,10 +270,11 @@ function materiaCatalog(params = new URLSearchParams(), preview = false) {
 
 export function temarioPage(params = new URLSearchParams(), path = paths.temario()) {
   const stage=params.get('etapa');
-  return {head:{title:'Cursos por materia · Argon Learning',description:'Cursos de matemáticas y ciencias organizados por temas.',path},
+  const area=areasStem.find(a=>a.id===params.get('area'));
+  return {head:{title:(area?.nombre || 'Cursos por materia')+' · Argon Learning',description:'Cursos de matemáticas y ciencias organizados por temas.',path},
     body:[header('courses'),h('main.page-enter.section',h('div.wrap',
-      h('h1',stage || (params.get('coleccion')==='ramas' ? 'Cursos de ramas y especialidades' : 'Cursos por materia')),h('a.btn.btn-secondary',{href:paths.temario()+'?explorar=1'},'Explorar ramas de matemáticas y física'),
-      h('p.section-sub',h('a.back-link',{href:stage?path:paths.temario()+'?programa=1'},stage?'Todas las materias':'Consultar el programa y los exámenes por etapa')),
+      h('h1',stage || area?.nombre || (params.get('coleccion')==='ramas' ? 'Cursos de ramas y especialidades' : 'Cursos por materia')),area ? null : h('a.btn.btn-secondary',{href:paths.temario()+'?explorar=1'},'Explorar ramas de matemáticas y física'),
+      area ? null : h('p.section-sub',h('a.back-link',{href:stage?path:paths.temario()+'?programa=1'},stage?'Todas las materias':'Consultar el programa y los exámenes por etapa')),
       materiaCatalog(params))),footer()],mount:toTop};
 }
 

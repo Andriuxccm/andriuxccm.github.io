@@ -1,3 +1,6 @@
+import celulaHumana from './celula-humana.js';
+import embriologiaHumana from './embriologia-humana.js';
+import virusEInmunidad from './virus-e-inmunidad.js';
 import relatividadGeneral from './relatividad-general.js';
 import membranasTransporte from './membranas-transporte.js';
 import basesDatosRelacionales from './bases-datos-relacionales.js';
@@ -160,7 +163,7 @@ export const pathways = [
 
 import { topicCourse } from '../topics/course.js';
 
-export const courses = [...pathways.map(prepararCurso), ...[...ampliacion, circulacionCardiopulmonar, membranasTransporte, basesDatosRelacionales, equilibrioViga, cicloRocas].map(prepararCurso), ...pathways.flatMap(source =>
+export const courses = [...pathways.map(prepararCurso), ...[...ampliacion, circulacionCardiopulmonar, membranasTransporte, basesDatosRelacionales, equilibrioViga, cicloRocas, celulaHumana, embriologiaHumana, virusEInmunidad].map(prepararCurso), ...pathways.flatMap(source =>
   cursoDeOrigen(source).chapters.flatMap(ch => ch.lessons.map(l => topicCourse(cursoDeOrigen(source), l))))];
 
 export function getCourse(id) {

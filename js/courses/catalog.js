@@ -29937,6 +29937,551 @@ export const courses = [
   ]
  },
  {
+  "id": "celula-humana",
+  "title": "La célula humana",
+  "standalone": true,
+  "subject": "health",
+  "stage": "Biología celular y molecular",
+  "level": "Básico",
+  "cover": "bodyphysics",
+  "tagline": "Qué hay dentro de una célula humana y para qué sirve cada parte: la membrana que la delimita, el citoplasma con sus orgánulos, la ruta por la que fabrica y exporta proteínas, las mitocondrias que le dan energía utilizable, y cómo células con el mismo ADN se especializan y se asocian en cuatro tipos de tejido.",
+  "description": "Qué hay dentro de una célula humana y para qué sirve cada parte: la membrana que la delimita, el citoplasma con sus orgánulos, la ruta por la que fabrica y exporta proteínas, las mitocondrias que le dan energía utilizable, y cómo células con el mismo ADN se especializan y se asocian en cuatro tipos de tejido.",
+  "palabrasClave": [
+   "célula",
+   "membrana plasmática",
+   "citoplasma",
+   "citosol",
+   "orgánulo",
+   "núcleo",
+   "ribosoma",
+   "retículo endoplasmático",
+   "aparato de Golgi",
+   "lisosoma",
+   "mitocondria",
+   "ATP",
+   "citoesqueleto",
+   "ruta de secreción",
+   "exocitosis",
+   "diferenciación celular",
+   "expresión génica",
+   "célula madre",
+   "tejido",
+   "epitelio",
+   "tejido conjuntivo",
+   "tejido muscular",
+   "tejido nervioso",
+   "histología",
+   "biología celular"
+  ],
+  "fuentes": [
+   {
+    "title": "SEER Training Modules: Cell Structure (National Cancer Institute, NIH)",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html"
+   },
+   {
+    "title": "SEER Training Modules: Body Tissues (National Cancer Institute, NIH)",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/"
+   },
+   {
+    "title": "SEER Training Modules: Epithelial Tissue (National Cancer Institute, NIH)",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/epithelial.html"
+   },
+   {
+    "title": "SEER Training Modules: Connective Tissue (National Cancer Institute, NIH)",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/connective.html"
+   },
+   {
+    "title": "SEER Training Modules: Muscle Tissue (National Cancer Institute, NIH)",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/muscle.html"
+   },
+   {
+    "title": "SEER Training Modules: Nervous Tissue (National Cancer Institute, NIH)",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/nervous.html"
+   },
+   {
+    "title": "NHGRI, Glosario parlante de términos genómicos y genéticos: Célula",
+    "url": "https://www.genome.gov/es/genetics-glossary/Celula"
+   },
+   {
+    "title": "NHGRI, Glosario: Membrana celular (membrana citoplasmática)",
+    "url": "https://www.genome.gov/es/genetics-glossary/Membrana-celular"
+   },
+   {
+    "title": "NHGRI, Glosario: Citoplasma",
+    "url": "https://www.genome.gov/es/genetics-glossary/Citoplasma"
+   },
+   {
+    "title": "NHGRI, Glosario: Núcleo celular",
+    "url": "https://www.genome.gov/es/genetics-glossary/N%C3%BAcleo-celular"
+   },
+   {
+    "title": "NHGRI, Glosario: Organelo",
+    "url": "https://www.genome.gov/es/genetics-glossary/Organelo"
+   },
+   {
+    "title": "NHGRI, Glosario: Ribosoma",
+    "url": "https://www.genome.gov/es/genetics-glossary/Ribosoma"
+   },
+   {
+    "title": "NHGRI, Glosario: Retículo endoplasmático (rugoso)",
+    "url": "https://www.genome.gov/es/genetics-glossary/Ret%C3%ADculo-endoplasm%C3%A1tico-rugoso"
+   },
+   {
+    "title": "NHGRI, Glosario: Aparato de Golgi",
+    "url": "https://www.genome.gov/es/genetics-glossary/Aparato-de-Golgi"
+   },
+   {
+    "title": "NHGRI, Glosario: Lisosoma",
+    "url": "https://www.genome.gov/es/genetics-glossary/Lisosoma"
+   },
+   {
+    "title": "NHGRI, Glosario: Mitocondria",
+    "url": "https://www.genome.gov/es/genetics-glossary/Mitocondria"
+   },
+   {
+    "title": "NHGRI, Glosario: ADN mitocondrial",
+    "url": "https://www.genome.gov/es/genetics-glossary/ADN-mitocondrial"
+   },
+   {
+    "title": "NHGRI, Glosario: Célula madre",
+    "url": "https://www.genome.gov/es/genetics-glossary/Celula-madre"
+   },
+   {
+    "title": "NHGRI, Glosario: Expresión génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Expresion-genica"
+   },
+   {
+    "title": "MedlinePlus Genetics (Biblioteca Nacional de Medicina de EE. UU.): ¿Qué es una célula?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/basica/celula/"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 3.1 The Cell Membrane",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 3.2 The Cytoplasm and Cellular Organelles",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 3.3 The Nucleus and DNA Replication",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 3.4 Protein Synthesis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 3.6 Cellular Differentiation",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-6-cellular-differentiation"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 4.1 Types of Tissues",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 4.2 Epithelial Tissue",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 5.1 Layers of the Skin",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 10.2 Skeletal Muscle",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 18.3 Erythrocytes",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 23.1 Overview of the Digestive System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+   },
+   {
+    "title": "OpenStax, Biology 2e, 4.3 Eukaryotic Cells",
+    "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+   },
+   {
+    "title": "OpenStax, Biology 2e, 4.4 The Endomembrane System and Proteins",
+    "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Primeras observaciones",
+    "lessons": [
+     {
+      "id": "partes",
+      "title": "Membrana, citoplasma y orgánulos: el plano de una célula",
+      "summary": "Identificar las grandes regiones de una célula humana (membrana plasmática, citoplasma y núcleo) y asignar a cada orgánulo su función principal.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     },
+     {
+      "id": "ruta",
+      "title": "Ruta de secreción y energía: fabricar, enviar y pagar el gasto",
+      "summary": "Seguir el camino de una proteína desde el ribosoma hasta el exterior de la célula y explicar de dónde sale la energía que ese trabajo consume.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     }
+    ]
+   },
+   {
+    "title": "Del modelo al caso",
+    "lessons": [
+     {
+      "id": "especializacion",
+      "title": "Especialización celular: el mismo ADN, oficios distintos",
+      "summary": "Explicar cómo células con el mismo ADN llegan a tener formas y funciones distintas, y deducir a qué se dedica una célula a partir de sus orgánulos.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     },
+     {
+      "id": "tejidos",
+      "title": "De las células a los tejidos: cuatro maneras de asociarse",
+      "summary": "Definir tejido, reconocer los cuatro tipos básicos por la disposición de sus células y de su matriz, y explicar cómo se combinan para formar un órgano.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "embriologia-humana",
+  "title": "Embriología humana inicial",
+  "standalone": true,
+  "subject": "health",
+  "stage": "Embriología humana",
+  "level": "Básico",
+  "cover": "bodyphysics",
+  "tagline": "Las tres primeras semanas del desarrollo humano, desde cero: cómo dos células con media dotación de cromosomas forman un cigoto, cómo este se divide sin crecer hasta ser un blastocisto, cómo se ancla en el útero y cómo un disco de dos capas se convierte en tres capas de las que saldrán todos los tejidos. Cada cifra de tiempo dice con qué reloj se mide: edad posfecundación o edad gestacional.",
+  "description": "Las tres primeras semanas del desarrollo humano, desde cero: cómo dos células con media dotación de cromosomas forman un cigoto, cómo este se divide sin crecer hasta ser un blastocisto, cómo se ancla en el útero y cómo un disco de dos capas se convierte en tres capas de las que saldrán todos los tejidos. Cada cifra de tiempo dice con qué reloj se mide: edad posfecundación o edad gestacional.",
+  "palabrasClave": [
+   "embriología",
+   "fecundación",
+   "cigoto",
+   "segmentación",
+   "mórula",
+   "blastocisto",
+   "trofoblasto",
+   "implantación",
+   "gonadotropina coriónica humana",
+   "disco bilaminar",
+   "epiblasto",
+   "gastrulación",
+   "línea primitiva",
+   "capas germinales",
+   "ectodermo",
+   "mesodermo",
+   "endodermo",
+   "edad gestacional",
+   "edad posfecundación"
+  ],
+  "fuentes": [
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 28.1 Fertilization",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 28.2 Embryonic Development",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development"
+   },
+   {
+    "title": "MedlinePlus en español, Desarrollo fetal",
+    "url": "https://medlineplus.gov/spanish/ency/article/002398.htm"
+   },
+   {
+    "title": "MedlinePlus en español, Edad gestacional",
+    "url": "https://medlineplus.gov/spanish/ency/article/002367.htm"
+   },
+   {
+    "title": "MedlinePlus, Pregnancy Test",
+    "url": "https://medlineplus.gov/lab-tests/pregnancy-test/"
+   },
+   {
+    "title": "UNSW Embryology, Gestational Age",
+    "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Gestational_Age"
+   },
+   {
+    "title": "UNSW Embryology, Week 1",
+    "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Week_1"
+   },
+   {
+    "title": "UNSW Embryology, Week 2",
+    "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Week_2"
+   },
+   {
+    "title": "UNSW Embryology, Week 3",
+    "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Week_3"
+   },
+   {
+    "title": "UNSW Embryology, Carnegie Stages",
+    "url": "https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_Stages"
+   },
+   {
+    "title": "embryology.ch (universidades de Friburgo, Lausana y Berna), Implantation stages",
+    "url": "https://embryology.ch/en/embryogenese/implantation/implantation-stages/intro/"
+   },
+   {
+    "title": "NICHD, About Pregnancy",
+    "url": "https://www.nichd.nih.gov/health/topics/pregnancy/conditioninfo"
+   },
+   {
+    "title": "NICHD, Pregnancy fact sheet",
+    "url": "https://www.nichd.nih.gov/health/topics/factsheets/pregnancy"
+   },
+   {
+    "title": "NHGRI, Talking Glossary: Haploid",
+    "url": "https://www.genome.gov/genetics-glossary/Haploid"
+   },
+   {
+    "title": "NHGRI, Talking Glossary: Diploid",
+    "url": "https://www.genome.gov/genetics-glossary/Diploid"
+   },
+   {
+    "title": "Office on Women's Health (womenshealth.gov), Stages of pregnancy",
+    "url": "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Primeras observaciones",
+    "lessons": [
+     {
+      "id": "fecundacion",
+      "title": "Fecundación y cigoto: dos células con media dotación forman una célula completa",
+      "summary": "Explicar dónde y en qué plazo puede ocurrir la fecundación, cómo se asegura que entre un solo espermatozoide, por qué el cigoto tiene 46 cromosomas y en qué se diferencian la edad posfecundación y la edad gestacional.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     },
+     {
+      "id": "segmentacion",
+      "title": "Segmentación y blastocisto: dividirse sin crecer y repartir los primeros papeles",
+      "summary": "Describir cómo el cigoto se divide sin aumentar de tamaño hasta formar la mórula y el blastocisto, distinguir el trofoblasto de la masa celular interna y situar la primera semana en los dos relojes.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     }
+    ]
+   },
+   {
+    "title": "Del modelo al caso",
+    "lessons": [
+     {
+      "id": "implantacion",
+      "title": "Implantación: el blastocisto se ancla en el útero y avisa de que está ahí",
+      "summary": "Explicar cómo y cuándo el blastocisto se introduce en el endometrio, qué papel tiene la gonadotropina coriónica humana, cómo se forma el disco bilaminar y dónde ocurre normalmente la implantación.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     },
+     {
+      "id": "gastrulacion",
+      "title": "Gastrulación: de dos capas a tres, y qué saldrá de cada una",
+      "summary": "Explicar cómo las células del epiblasto migran por la línea primitiva y forman las tres capas germinales, asignar tejidos a cada capa y situar la gastrulación y el paso de embrión a feto en los dos relojes.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "virus-e-inmunidad",
+  "title": "Virus e inmunidad",
+  "standalone": true,
+  "subject": "health",
+  "stage": "Virología e inmunología",
+  "level": "Básico",
+  "cover": "bodyphysics",
+  "tagline": "Qué es un virión y por qué no es una célula, qué reconoce la inmunidad innata, cómo trabajan los anticuerpos y los linfocitos, y por qué la memoria inmunitaria explica la vacunación. Curso conceptual de biología, prevención y salud pública, pensado para quien empieza desde cero.",
+  "description": "Qué es un virión y por qué no es una célula, qué reconoce la inmunidad innata, cómo trabajan los anticuerpos y los linfocitos, y por qué la memoria inmunitaria explica la vacunación. Curso conceptual de biología, prevención y salud pública, pensado para quien empieza desde cero.",
+  "palabrasClave": [
+   "virus",
+   "virión",
+   "cápside",
+   "envoltura vírica",
+   "receptor celular",
+   "tropismo",
+   "inmunidad innata",
+   "fagocito",
+   "interferón",
+   "inflamación",
+   "antígeno",
+   "epítopo",
+   "anticuerpo",
+   "linfocito B",
+   "linfocito T",
+   "célula plasmática",
+   "memoria inmunitaria",
+   "vacuna",
+   "inmunidad pasiva",
+   "inmunidad colectiva"
+  ],
+  "fuentes": [
+   {
+    "title": "NHGRI, Glosario parlante de términos genómicos y genéticos: Virus",
+    "url": "https://www.genome.gov/es/genetics-glossary/Virus"
+   },
+   {
+    "title": "NHGRI, Glosario parlante de términos genómicos y genéticos: Anticuerpo",
+    "url": "https://www.genome.gov/es/genetics-glossary/Anticuerpo"
+   },
+   {
+    "title": "NHGRI, Glosario parlante de términos genómicos y genéticos: Linfocito",
+    "url": "https://www.genome.gov/es/genetics-glossary/Linfocito"
+   },
+   {
+    "title": "OpenStax, Microbiology, 6.1 Viruses",
+    "url": "https://openstax.org/books/microbiology/pages/6-1-viruses"
+   },
+   {
+    "title": "OpenStax, Microbiology, 6.2 The Viral Life Cycle",
+    "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle"
+   },
+   {
+    "title": "OpenStax, Biology 2e, 21.1 Viral Evolution, Morphology, and Classification",
+    "url": "https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification"
+   },
+   {
+    "title": "OpenStax, Microbiology, 17.1 Physical Defenses",
+    "url": "https://openstax.org/books/microbiology/pages/17-1-physical-defenses"
+   },
+   {
+    "title": "OpenStax, Microbiology, 17.2 Chemical Defenses",
+    "url": "https://openstax.org/books/microbiology/pages/17-2-chemical-defenses"
+   },
+   {
+    "title": "OpenStax, Microbiology, 17.3 Cellular Defenses",
+    "url": "https://openstax.org/books/microbiology/pages/17-3-cellular-defenses"
+   },
+   {
+    "title": "OpenStax, Microbiology, 17.4 Pathogen Recognition and Phagocytosis",
+    "url": "https://openstax.org/books/microbiology/pages/17-4-pathogen-recognition-and-phagocytosis"
+   },
+   {
+    "title": "OpenStax, Microbiology, 17.5 Inflammation and Fever",
+    "url": "https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 21.2 Barrier Defenses and the Innate Immune Response",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response"
+   },
+   {
+    "title": "OpenStax, Microbiology, 18.1 Overview of Specific Adaptive Immunity",
+    "url": "https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity"
+   },
+   {
+    "title": "OpenStax, Microbiology, 18.2 Major Histocompatibility Complexes and Antigen-Presenting Cells",
+    "url": "https://openstax.org/books/microbiology/pages/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells"
+   },
+   {
+    "title": "OpenStax, Microbiology, 18.3 T Lymphocytes and Cellular Immunity",
+    "url": "https://openstax.org/books/microbiology/pages/18-3-t-lymphocytes-and-cellular-immunity"
+   },
+   {
+    "title": "OpenStax, Microbiology, 18.4 B Lymphocytes and Humoral Immunity",
+    "url": "https://openstax.org/books/microbiology/pages/18-4-b-lymphocytes-and-humoral-immunity"
+   },
+   {
+    "title": "OpenStax, Microbiology, 18.5 Vaccines",
+    "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines"
+   },
+   {
+    "title": "OpenStax, Anatomy and Physiology 2e, 21.3 The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types"
+   },
+   {
+    "title": "MedlinePlus en español, Enciclopedia médica: Respuesta inmunitaria",
+    "url": "https://medlineplus.gov/spanish/ency/article/000821.htm"
+   },
+   {
+    "title": "MedlinePlus Genetics, What are mRNA vaccines and how do they work?",
+    "url": "https://medlineplus.gov/genetics/understanding/therapy/mrnavaccines/"
+   },
+   {
+    "title": "CDC, Explaining How Vaccines Work",
+    "url": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html"
+   },
+   {
+    "title": "CDC, Possible Side Effects from Vaccines",
+    "url": "https://www.cdc.gov/vaccines/basics/possible-side-effects.html"
+   },
+   {
+    "title": "CDC, Healthy Habits: Antibiotic Do's and Don'ts",
+    "url": "https://www.cdc.gov/antibiotic-use/about/index.html"
+   },
+   {
+    "title": "OMS, ¿Cómo actúan las vacunas?",
+    "url": "https://www.who.int/es/news-room/feature-stories/detail/how-do-vaccines-work"
+   },
+   {
+    "title": "OMS, Vacunas e inmunización: ¿qué es la vacunación?",
+    "url": "https://www.who.int/es/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+   },
+   {
+    "title": "OMS, Inmunidad colectiva, confinamientos y COVID-19 (página de 2020 conservada como referencia)",
+    "url": "https://www.who.int/es/news-room/questions-and-answers/item/herd-immunity-lockdowns-and-covid-19"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Primeras observaciones",
+    "lessons": [
+     {
+      "id": "virion",
+      "title": "Un virión no es una célula",
+      "summary": "Distinguir un virión de una célula por lo que tiene y por lo que le falta, y explicar por qué un virus solo puede multiplicarse dentro de una célula que tenga el receptor adecuado.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     },
+     {
+      "id": "innata",
+      "title": "La inmunidad innata reconoce patrones",
+      "summary": "Explicar qué barreras, señales y células forman la inmunidad innata, qué reconocen sus receptores y por qué su respuesta es rápida pero no específica.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     }
+    ]
+   },
+   {
+    "title": "Del modelo al caso",
+    "lessons": [
+     {
+      "id": "linfocitos",
+      "title": "Anticuerpos y linfocitos: la respuesta específica",
+      "summary": "Explicar qué es un antígeno, cómo se une a él un anticuerpo y qué hace cada tipo de linfocito, distinguiendo lo que actúa sobre el virión libre de lo que actúa sobre la célula infectada.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     },
+     {
+      "id": "memoria",
+      "title": "Memoria inmunitaria y vacunación",
+      "summary": "Explicar por qué un segundo encuentro con un antígeno produce una respuesta más rápida y más intensa, cómo aprovecha eso una vacuna y qué significan inmunidad pasiva e inmunidad colectiva.",
+      "icon": "layers",
+      "nSteps": 14,
+      "minutes": 13
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "ratios--fractions",
   "sourceId": "ratios",
   "sourceLesson": "fractions",

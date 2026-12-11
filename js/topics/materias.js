@@ -19,7 +19,9 @@ const groups = {
   'Termodinámica y física moderna': 'fisica-atomica-molecular materia-condensada fenomenos-criticos campos-cuanticos superconductividad relatividad-general estados-cuanticos thermo heat statmech relativity spacetime quantum quantumcomp nuclear particles',
   'Astronomía y ciencias de la Tierra': 'ciclo-rocas geofisica astroparticulas astronomia-observacional relatividad-numerica earthquakes telescopes gravity tides planets weather climate astronomy exoplanets blackholes cosmology',
   'Química y bioquímica': 'reactions bonding shapes imf thermochem equilibrium acids electrochem organic colour biochem periodic chirality mechanisms spectroscopy drugs',
-  'Biología celular y molecular': 'membranas-transporte',
+  'Biología celular y molecular': 'celula-humana membranas-transporte',
+  'Embriología humana': 'embriologia-humana',
+  'Virología e inmunología': 'virus-e-inmunidad',
   'Ingeniería estructural': 'equilibrio-viga',
   'Anatomía y fisiología humanas': 'circulacion-cardiopulmonar'
 };

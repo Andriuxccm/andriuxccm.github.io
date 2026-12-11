@@ -1111,3 +1111,5 @@ textarea.reasoning-input { width: 100%; text-align: left; font: inherit; padding
 
 .tabla-desplazable { max-width: 100%; overflow-x: auto; margin-block: 1rem; }
 .tabla-desplazable caption { text-align: left; font-weight: 700; }
+
+.catalog-relacionadas { margin: 3rem 0 1rem; font-size: clamp(1.6rem, 3vw, 2.2rem); }

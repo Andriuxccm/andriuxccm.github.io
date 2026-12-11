@@ -8,7 +8,7 @@ export const areasStem = [
   {id:'ciencias', nombre:'Ciencias naturales', materias:['Mecánica y fluidos','Ondas, sonido y óptica','Electricidad y magnetismo','Termodinámica y física moderna','Astronomía y ciencias de la Tierra','Química y bioquímica'], cursos:['epidemics','populations','procesos-biologicos']},
   {id:'tecnologia', nombre:'Tecnología e informática', materias:['Informática y ciencia de datos'], cursos:['graphics','quantumcomp','semiconductors']},
   {id:'ingenieria', nombre:'Ingeniería', materias:[], cursos:['electricity','machines','materials','grid','control','control-optimo','rc','flight','rockets','acustica-arquitectonica','fotonica-guiada','semiconductors','instrumentacion-metrologia','teoria-elasticidad','medios-porosos']},
-  {id:'medicina', nombre:'Medicina y ciencias de la salud', materias:['Anatomía y fisiología humanas'], cursos:['bodyphysics','drugs','epidemics','biofisica-medicion']}
+  {id:'medicina', nombre:'Medicina y ciencias de la salud', materias:['Biología celular y molecular','Embriología humana','Virología e inmunología','Anatomía y fisiología humanas'], cursos:['bodyphysics','drugs','epidemics','biofisica-medicion']}
 ];
 
 const cursosPorArea = new Map(areasStem.map(area=>[area.id,new Set([

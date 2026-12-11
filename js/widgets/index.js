@@ -2,6 +2,7 @@ import { ensureDefs } from '../lib/svg.js';
 
 // Each widget is its own module, fetched the first time a lesson needs it.
 const LOADERS = {
+  laminaBiomedica: () => import('./laminaBiomedica.js'),
   membrana: () => import('./membrana.js'),
   relaciones: () => import('./relaciones.js'),
   viga: () => import('./viga.js'),
