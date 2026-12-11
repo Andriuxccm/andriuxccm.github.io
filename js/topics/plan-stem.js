@@ -237,7 +237,7 @@ export const planStem = [
         "cursos": [
           "De monómero a polímero: adición y condensación",
           "Familias de plásticos y sus propiedades",
-          "Elastómeros y fibras",
+          "Elastómeros y fibras: por qué un polímero estira y otro resiste",
           "Degradación y reciclaje de los plásticos",
           "Coloides: emulsiones, espumas y geles",
           "Tensioactivos: por qué limpia un detergente",
@@ -328,7 +328,7 @@ export const planStem = [
           "Especiación: cómo se separan las especies",
           "Árboles filogenéticos: cómo se leen y cómo se construyen",
           "Pruebas de la evolución: fósiles, anatomía comparada y genomas",
-          "Evolución humana",
+          "Evolución humana: qué cuentan los fósiles y los genomas",
           "Coevolución: adaptaciones recíprocas entre especies"
         ],
         "fuente": "https://webarchive.unesco.org/web/20160802234822/http://www.uis.unesco.org/ScienceTechnology/Documents/38235147.pdf",
@@ -375,7 +375,7 @@ export const planStem = [
           "Transporte de agua y de savia en la planta",
           "Flor, polinización, fruto y semilla",
           "Hormonas vegetales y respuestas a la luz y a la gravedad",
-          "Germinación y crecimiento",
+          "Germinación y crecimiento: de la semilla a la planta adulta",
           "Identificar plantas con una clave dicotómica",
           "Plantas y personas: domesticación y cultivos"
         ],
@@ -397,7 +397,7 @@ export const planStem = [
           "Vertebrados: peces, anfibios, reptiles, aves y mamíferos",
           "Anatomía y fisiología comparadas: un mismo problema, soluciones distintas",
           "Comportamiento animal: instinto, aprendizaje y comunicación",
-          "Migraciones y orientación",
+          "Migraciones y orientación: cómo encuentran el camino los animales",
           "Aves: cómo se observan y se identifican"
         ],
         "fuente": "https://webarchive.unesco.org/web/20160802234822/http://www.uis.unesco.org/ScienceTechnology/Documents/38235147.pdf",
@@ -442,11 +442,11 @@ export const planStem = [
           "Ciclos del agua, del carbono, del nitrógeno y del fósforo",
           "Dinámica de poblaciones en el campo: censos y tablas de vida",
           "Competencia, depredación y mutualismo",
-          "Biomas terrestres",
+          "Biomas terrestres: cómo el clima decide la vegetación",
           "Ecosistemas marinos y de agua dulce",
           "Medir la biodiversidad: riqueza, abundancia e índices",
           "Conservación: especies amenazadas, hábitats y áreas protegidas",
-          "Especies invasoras"
+          "Especies invasoras: cómo llegan, por qué prosperan y qué daño causan"
         ],
         "fuente": "https://webarchive.unesco.org/web/20160802234822/http://www.uis.unesco.org/ScienceTechnology/Documents/38235147.pdf",
         "grupo": "Biología",
@@ -477,7 +477,7 @@ export const planStem = [
           "Estructura de los ácidos nucleicos",
           "Estructura de proteínas: niveles, métodos y bases de datos públicas",
           "Regulación de enzimas: alosterismo y modificación covalente",
-          "Lípidos y membranas"
+          "Lípidos y membranas: de la molécula a la bicapa"
         ],
         "fuente": "https://webarchive.unesco.org/web/20160802234822/http://www.uis.unesco.org/ScienceTechnology/Documents/38235147.pdf",
         "grupo": "Biología",
@@ -561,7 +561,7 @@ export const planStem = [
           "Ríos: caudal, erosión, transporte y crecidas",
           "Aguas subterráneas y acuíferos",
           "Océanos: salinidad, temperatura y corrientes",
-          "Glaciares y criosfera",
+          "Glaciares y criosfera: cómo se forma, se mueve y se funde el hielo",
           "Formación del suelo y perfiles",
           "Geoquímica: cómo se reparten los elementos en la Tierra",
           "Recursos hídricos: disponibilidad, usos y sequías"
@@ -641,7 +641,7 @@ export const planStem = [
         "cursos": [
           "El bosque como ecosistema: estructura y sucesión",
           "Medir un bosque: inventario y crecimiento",
-          "Gestión forestal sostenible",
+          "Gestión forestal sostenible: cuánto se puede cortar sin agotar el bosque",
           "Incendios forestales: comportamiento del fuego y prevención",
           "Pesquerías: rendimiento máximo sostenible y sobrepesca",
           "Acuicultura: principios y efectos ambientales"
@@ -690,7 +690,7 @@ export const planStem = [
           "Conservación por calor, frío, secado y acidez",
           "Fermentaciones alimentarias: principios",
           "Aditivos: funciones y evaluación de su seguridad",
-          "Análisis sensorial",
+          "Análisis sensorial: medir sabor, olor y textura con personas",
           "Envases y vida útil",
           "Sistemas de control de la seguridad alimentaria: análisis de peligros y puntos críticos"
         ],
@@ -743,13 +743,13 @@ export const planStem = [
         ],
         "cursos": [
           "Variables, tipos y expresiones",
-          "Condicionales y bucles",
+          "Condicionales y bucles: decidir y repetir en un programa",
           "Funciones: dividir un problema en partes",
           "Listas, diccionarios y otras colecciones",
           "Leer y escribir archivos",
           "Depurar: encontrar un error con método",
           "Pruebas unitarias desde el primer programa",
-          "Leer código ajeno"
+          "Leer código ajeno: estrategias para entender un programa que no has escrito"
         ],
         "fuente": "https://csed.acm.org/knowledge-areas/",
         "grupo": "Programación e ingeniería del software",
@@ -867,13 +867,13 @@ export const planStem = [
         ],
         "cursos": [
           "Qué hace un sistema operativo",
-          "Procesos e hilos",
-          "Planificación del procesador",
+          "Procesos e hilos: cómo un ordenador hace varias cosas a la vez",
+          "Planificación del procesador: quién se ejecuta y durante cuánto tiempo",
           "Memoria virtual y paginación",
-          "Sistemas de archivos",
+          "Sistemas de archivos: cómo se guardan y se encuentran los datos en un disco",
           "Concurrencia: condiciones de carrera, cerrojos e interbloqueos",
           "Permisos y aislamiento entre programas",
-          "Virtualización y contenedores"
+          "Virtualización y contenedores: varios sistemas aislados en una sola máquina"
         ],
         "fuente": "https://csed.acm.org/knowledge-areas/",
         "grupo": "Sistemas",
@@ -918,7 +918,7 @@ export const planStem = [
           "Paralelismo y concurrencia: en qué se diferencian",
           "Aceleración y ley de Amdahl",
           "Programar con memoria compartida",
-          "Paso de mensajes",
+          "Paso de mensajes: coordinar procesos que no comparten memoria",
           "Relojes, orden de eventos y consenso",
           "Replicación y tolerancia a fallos",
           "Coherencia, disponibilidad y particiones: el compromiso",
@@ -1052,7 +1052,7 @@ export const planStem = [
           "Accesibilidad web: percibir, operar, comprender",
           "Diseño para lectores de pantalla y navegación por teclado",
           "Color y contraste sin depender solo del color",
-          "Escribir para interfaces"
+          "Escribir para interfaces: textos de botones, errores y ayudas"
         ],
         "fuente": "https://csed.acm.org/knowledge-areas/",
         "grupo": "Interacción y plataformas",
@@ -1145,7 +1145,7 @@ export const planStem = [
           "Análisis de riesgos: activos, amenazas, probabilidad e impacto",
           "Políticas de seguridad y responsabilidades",
           "Protección de datos personales: principios y obligaciones",
-          "Continuidad del negocio",
+          "Continuidad del negocio: seguir funcionando tras un incidente grave",
           "Auditoría y evaluación de controles",
           "Seguridad en la cadena de suministro de software"
         ],
@@ -1183,7 +1183,7 @@ export const planStem = [
         "cursos": [
           "Historia de la informática",
           "Propiedad intelectual y software libre",
-          "Privacidad y vigilancia",
+          "Privacidad y vigilancia: qué datos se recogen y con qué límites",
           "Impacto ambiental de la computación",
           "Sesgos algorítmicos y decisiones automatizadas",
           "Responsabilidad profesional y códigos de ética",
@@ -1213,8 +1213,8 @@ export const planStem = [
           "Diagramas de esfuerzo cortante y de momento flector",
           "Tensión y deformación: ley de Hooke en una barra",
           "Flexión de vigas: tensiones y flecha",
-          "Torsión de ejes",
-          "Pandeo de columnas",
+          "Torsión de ejes: tensiones y giro bajo un par",
+          "Pandeo de columnas: por qué una barra esbelta cede antes de romperse",
           "Centro de gravedad y momentos de inercia de una sección"
         ],
         "fuente": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/",
@@ -1249,7 +1249,7 @@ export const planStem = [
           "Dinámica del sólido rígido en el plano",
           "Vibraciones de un grado de libertad",
           "Resonancia y aislamiento de vibraciones",
-          "Equilibrado de rotores",
+          "Equilibrado de rotores: por qué vibra una rueda y cómo se corrige",
           "Trenes de engranajes y relaciones de transmisión"
         ],
         "fuente": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/",
@@ -1280,7 +1280,7 @@ export const planStem = [
           "Ciclos de potencia: del vapor a la turbina de gas",
           "Ciclos de refrigeración y bombas de calor",
           "Conducción, convección y radiación en problemas de ingeniería",
-          "Intercambiadores de calor",
+          "Intercambiadores de calor: tipos y cálculo básico",
           "Aire húmedo y climatización",
           "Combustión: balance y eficiencia"
         ],
@@ -1335,12 +1335,12 @@ export const planStem = [
         ],
         "cursos": [
           "Dibujo técnico: vistas, cortes y acotación",
-          "Tolerancias y ajustes",
+          "Tolerancias y ajustes: cuánto puede desviarse una pieza y seguir encajando",
           "Diseño asistido por ordenador: del boceto a la pieza",
           "El proceso de diseño: necesidad, alternativas, prototipo y ensayo",
           "Procesos de fabricación: fundición, conformado, mecanizado y unión",
-          "Fabricación aditiva",
-          "Metrología dimensional",
+          "Fabricación aditiva: construir una pieza capa a capa",
+          "Metrología dimensional: medir piezas con calibre, micrómetro y máquina de coordenadas",
           "Diseño para la fabricación y el montaje"
         ],
         "fuente": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/",
@@ -1394,10 +1394,10 @@ export const planStem = [
         "cursos": [
           "Leyes de Kirchhoff y análisis de circuitos",
           "Corriente alterna: fasores, impedancia y potencia",
-          "Diodos y rectificadores",
+          "Diodos y rectificadores: de la corriente alterna a la continua",
           "Transistores como interruptor y como amplificador",
-          "Amplificadores operacionales",
-          "Filtros analógicos",
+          "Amplificadores operacionales: sumar, amplificar y comparar señales",
+          "Filtros analógicos: dejar pasar unas frecuencias y atenuar otras",
           "Electrónica digital: de las puertas a los registros",
           "Convertidores entre analógico y digital"
         ],
@@ -1423,9 +1423,9 @@ export const planStem = [
           "Circuitos eléctricos y electrónica"
         ],
         "cursos": [
-          "Transformadores",
+          "Transformadores: cambiar la tensión sin perder potencia",
           "Motores y generadores: principio y tipos",
-          "Sistemas trifásicos",
+          "Sistemas trifásicos: por qué la red usa tres fases",
           "La red eléctrica: generación, transporte y distribución",
           "Energía solar fotovoltaica y eólica: de la fuente a la red",
           "Almacenamiento de energía: baterías y bombeo",
@@ -1453,11 +1453,11 @@ export const planStem = [
         ],
         "cursos": [
           "Señales y sistemas: respuesta al impulso y en frecuencia",
-          "Muestreo y cuantificación",
+          "Muestreo y cuantificación: convertir una señal continua en números",
           "Modulación analógica y digital",
           "Ruido, ancho de banda y capacidad de un canal",
-          "Antenas y propagación",
-          "Fibra óptica",
+          "Antenas y propagación: cómo sale y llega una onda de radio",
+          "Fibra óptica: guiar la luz para transmitir datos",
           "Códigos detectores y correctores de errores en la práctica"
         ],
         "fuente": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/",
@@ -1485,7 +1485,7 @@ export const planStem = [
         "cursos": [
           "Realimentación: por qué estabiliza y cuándo desestabiliza",
           "Controlador proporcional, integral y derivativo",
-          "Sensores y actuadores",
+          "Sensores y actuadores: medir y mover en un sistema automático",
           "Autómatas programables y automatización industrial",
           "Cinemática de un brazo robótico",
           "Robots móviles: localización y planificación de trayectorias",
@@ -1574,7 +1574,7 @@ export const planStem = [
         ],
         "cursos": [
           "Explotación a cielo abierto y subterránea: principios y seguridad",
-          "Procesamiento de minerales",
+          "Procesamiento de minerales: triturar, separar y concentrar",
           "Geología aplicada a la ingeniería: laderas, túneles y presas",
           "Yacimientos de hidrocarburos: origen y extracción",
           "Geotermia y almacenamiento subterráneo",
@@ -1627,13 +1627,13 @@ export const planStem = [
           "Termodinámica técnica y transferencia de calor"
         ],
         "cursos": [
-          "Balances de materia",
+          "Balances de materia: lo que entra, lo que sale y lo que se acumula",
           "Balances de energía en procesos",
           "Reactores químicos: discontinuo, de mezcla completa y de flujo en pistón",
           "Columnas de destilación: etapas de equilibrio y reflujo",
           "Absorción, extracción y filtración",
           "Diagramas de flujo de un proceso",
-          "Control de procesos",
+          "Control de procesos: mantener temperatura, nivel y caudal en una planta",
           "Seguridad de procesos: análisis de peligros y lecciones de accidentes industriales"
         ],
         "fuente": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/",
@@ -1663,11 +1663,11 @@ export const planStem = [
           "Estructura de los metales: cristales, granos y defectos",
           "Diagramas de fases y tratamientos térmicos",
           "Aceros y aleaciones ligeras",
-          "Cerámicas y vidrios",
-          "Polímeros de ingeniería",
-          "Materiales compuestos",
-          "Corrosión y protección",
-          "Fatiga y fractura",
+          "Cerámicas y vidrios: duros, frágiles y resistentes al calor",
+          "Polímeros de ingeniería: elegir un plástico por sus propiedades",
+          "Materiales compuestos: fibra y matriz trabajando juntas",
+          "Corrosión y protección: por qué se oxida un metal y cómo se evita",
+          "Fatiga y fractura: por qué una pieza rompe tras muchos ciclos de carga",
           "Selección de materiales para un diseño",
           "Nanomateriales: propiedades y precauciones"
         ],
@@ -1701,7 +1701,7 @@ export const planStem = [
           "Teoría de colas en servicios y fábricas",
           "Ergonomía y seguridad laboral",
           "Ingeniería de sistemas: requisitos, interfaces y verificación",
-          "Mantenimiento y fiabilidad"
+          "Mantenimiento y fiabilidad: prevenir averías con datos"
         ],
         "fuente": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/",
         "grupo": "Procesos y materiales",
@@ -1761,7 +1761,7 @@ export const planStem = [
         "cursos": [
           "Flotabilidad y estabilidad de un buque",
           "Resistencia al avance y propulsión",
-          "Estructura del casco",
+          "Estructura del casco: cómo resiste un buque las olas y la carga",
           "Comportamiento del buque en el oleaje",
           "Plataformas marinas y energía eólica marina",
           "Puertos y obras costeras"
@@ -1820,7 +1820,7 @@ export const planStem = [
           "Instrumentación biomédica: del electrodo a la pantalla",
           "Procesamiento de señales fisiológicas",
           "Equipos de imagen médica como sistemas de ingeniería",
-          "Biomateriales e implantes",
+          "Biomateriales e implantes: qué exige el cuerpo a un material",
           "Órganos artificiales y dispositivos de asistencia",
           "Seguridad eléctrica y regulación de los productos sanitarios",
           "Ingeniería de la rehabilitación: prótesis y ayudas técnicas"
@@ -2024,7 +2024,7 @@ export const planStem = [
           "El corazón por fuera y por dentro: cavidades, tabiques y válvulas",
           "Grandes vasos y circulación coronaria",
           "Pulmones, pleura y vía aérea",
-          "Mediastino y diafragma",
+          "Mediastino y diafragma: qué separa y qué atraviesa el tórax",
           "Tubo digestivo: del esófago al recto",
           "Hígado, vías biliares, páncreas y bazo",
           "Peritoneo: cómo se disponen los órganos en el abdomen",
@@ -2052,7 +2052,7 @@ export const planStem = [
           "Compartimentos líquidos del organismo y ósmosis entre ellos",
           "Potencial de membrana en reposo: de dónde sale el voltaje",
           "Potencial de acción: cómo viaja una señal por una neurona",
-          "Sinapsis y neurotransmisores",
+          "Sinapsis y neurotransmisores: cómo pasa la señal de una neurona a otra",
           "Contracción del músculo esquelético: del impulso nervioso a la fuerza",
           "Músculo liso y músculo cardíaco: en qué se diferencian del esquelético",
           "Temperatura corporal y su regulación"
@@ -2142,7 +2142,7 @@ export const planStem = [
           "Balance de sodio y potasio",
           "Equilibrio ácido-base: tampones, pulmón y riñón",
           "El riñón como órgano endocrino: presión arterial, glóbulos rojos y calcio",
-          "Vejiga y micción"
+          "Vejiga y micción: almacenar y vaciar la orina"
         ],
         "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2674",
         "grupo": "Ciencias básicas",
@@ -2163,7 +2163,7 @@ export const planStem = [
           "Masticación, deglución y motilidad del tubo digestivo",
           "Secreciones digestivas: saliva, jugo gástrico, bilis y jugo pancreático",
           "Digestión y absorción de glúcidos, proteínas y grasas",
-          "Funciones del hígado",
+          "Funciones del hígado: metabolismo, bilis y depuración",
           "Absorción de agua, vitaminas y minerales",
           "Microbiota intestinal: qué hace y cómo se estudia",
           "Energía y nutrientes: principios básicos de la nutrición humana",
@@ -2182,13 +2182,13 @@ export const planStem = [
         "cursos": [
           "Hormonas: tipos, receptores y ejes de regulación",
           "Hipotálamo e hipófisis: el centro de mando endocrino",
-          "Tiroides y metabolismo",
+          "Tiroides y metabolismo: cómo se regula el ritmo de las células",
           "Páncreas endocrino: insulina, glucagón y glucemia",
           "Glándulas suprarrenales y respuesta al estrés",
           "Regulación del calcio y del fosfato",
           "Ciclo menstrual: ovario, útero y hormonas",
           "Fisiología del embarazo, el parto y la lactancia",
-          "Función reproductora masculina",
+          "Función reproductora masculina: testículo, hormonas y formación de espermatozoides",
           "Crecimiento, pubertad y envejecimiento"
         ],
         "fuente": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2674",
@@ -2209,11 +2209,11 @@ export const planStem = [
           "Receptores sensoriales: de un estímulo a una señal nerviosa",
           "Tacto, temperatura y dolor",
           "Visión: de la retina a la corteza",
-          "Audición y equilibrio",
-          "Gusto y olfato",
+          "Audición y equilibrio: del sonido y el movimiento a la señal nerviosa",
+          "Gusto y olfato: sentidos químicos",
           "Reflejos y control del movimiento",
           "Sistema nervioso autónomo: simpático y parasimpático",
-          "Sueño y vigilia",
+          "Sueño y vigilia: fases, ritmos y regulación",
           "Aprendizaje y memoria: bases celulares",
           "Lenguaje y funciones superiores: qué se sabe y qué no"
         ],
@@ -2407,7 +2407,7 @@ export const planStem = [
         "cursos": [
           "Insuficiencia cardíaca: cuando la bomba no cubre la demanda",
           "Hipertensión arterial: mecanismos y órganos que se dañan",
-          "Aterosclerosis e isquemia",
+          "Aterosclerosis e isquemia: cómo se estrecha una arteria y qué ocurre aguas abajo",
           "Obstrucción y restricción: dos formas de fallo de la ventilación",
           "Hipoxemia: mecanismos por los que baja el oxígeno en la sangre",
           "Insuficiencia renal aguda y crónica",
@@ -2648,7 +2648,7 @@ export const planStem = [
           "Tuberculosis: historia, transmisión y prevención",
           "Enfermedades de la pleura: derrame y neumotórax",
           "Cáncer de pulmón: factores de riesgo y principios de diagnóstico",
-          "Apnea del sueño",
+          "Apnea del sueño: por qué se cierra la vía aérea al dormir",
           "Insuficiencia respiratoria: tipos y razonamiento con gasometrías ficticias"
         ],
         "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176",
@@ -2702,8 +2702,8 @@ export const planStem = [
           "Enfermedad renal crónica: estadios y consecuencias",
           "Daño renal agudo: antes, dentro y después del riñón",
           "Glomerulonefritis y síndrome nefrótico: principios",
-          "Infecciones urinarias",
-          "Cálculos urinarios",
+          "Infecciones urinarias: por qué ocurren y cómo se previenen",
+          "Cálculos urinarios: cómo se forman y por qué duelen",
           "Próstata: hiperplasia y cáncer",
           "Diálisis y trasplante renal: fundamentos",
           "Incontinencia y trastornos de la micción"
@@ -2729,7 +2729,7 @@ export const planStem = [
         "cursos": [
           "Diabetes tipo 1 y tipo 2: en qué se diferencian",
           "Complicaciones de la diabetes y su prevención",
-          "Hipotiroidismo e hipertiroidismo",
+          "Hipotiroidismo e hipertiroidismo: dos fallos opuestos del mismo eje",
           "Obesidad: regulación del peso y riesgos asociados",
           "Trastornos de los lípidos y riesgo cardiovascular",
           "Osteoporosis y metabolismo del calcio",
@@ -2940,7 +2940,7 @@ export const planStem = [
           "Salud mental y trastorno mental: cómo se define y clasifica",
           "La exploración psicopatológica: qué se observa",
           "Depresión y trastorno bipolar",
-          "Trastornos de ansiedad",
+          "Trastornos de ansiedad: cuándo una respuesta normal se vuelve un problema",
           "Esquizofrenia y otras psicosis",
           "Trastornos del neurodesarrollo y salud mental en la infancia y la adolescencia",
           "Adicciones: mecanismos y prevención",
@@ -2970,8 +2970,8 @@ export const planStem = [
         "cursos": [
           "Lesiones elementales de la piel: el vocabulario de la dermatología",
           "Dermatitis atópica y de contacto",
-          "Psoriasis",
-          "Acné",
+          "Psoriasis: una enfermedad inflamatoria crónica de la piel",
+          "Acné: qué ocurre en el folículo y por qué aparece en la adolescencia",
           "Infecciones de la piel: bacterias, hongos y virus",
           "Lunares y cáncer de piel: señales de alarma y fotoprotección",
           "Quemaduras: clasificación por profundidad y extensión"
@@ -2996,7 +2996,7 @@ export const planStem = [
         "cursos": [
           "El ojo como sistema óptico: miopía, hipermetropía, astigmatismo y presbicia",
           "Ojo rojo: causas frecuentes y señales de alarma",
-          "Cataratas",
+          "Cataratas: cuando el cristalino pierde transparencia",
           "Glaucoma: presión intraocular y nervio óptico",
           "Enfermedades de la retina: diabetes y degeneración macular",
           "Estrabismo y ambliopía en la infancia"
@@ -3027,7 +3027,7 @@ export const planStem = [
           "Otitis: externa, media y sus complicaciones",
           "Vértigo: origen periférico y central",
           "Nariz y senos paranasales: rinitis y sinusitis",
-          "Faringe y amígdalas",
+          "Faringe y amígdalas: infecciones frecuentes y señales de alarma",
           "Laringe y voz: disfonía y señales de alarma",
           "Audiometría: cómo se lee"
         ],
@@ -3058,7 +3058,7 @@ export const planStem = [
           "Edad gestacional: cómo se cuenta y por qué difiere de la edad del embrión",
           "Parto normal: fases",
           "Complicaciones del embarazo: hipertensión, diabetes gestacional y parto prematuro",
-          "Puerperio y lactancia",
+          "Puerperio y lactancia: cambios tras el parto",
           "Anticoncepción: métodos según su mecanismo",
           "Trastornos del ciclo menstrual y menopausia",
           "Cribado del cáncer de cuello uterino y de mama",
@@ -3180,12 +3180,12 @@ export const planStem = [
         "cursos": [
           "Cómo se interpreta una analítica: valores de referencia y variabilidad",
           "Bioquímica de la sangre: glucosa, iones, función renal y función hepática",
-          "Análisis de orina",
-          "Pruebas de coagulación",
+          "Análisis de orina: qué informa cada parámetro",
+          "Pruebas de coagulación: qué parte de la hemostasia explora cada una",
           "Marcadores de daño cardíaco, inflamación e infección",
           "El diagnóstico microbiológico: qué responde un cultivo, una serología y una prueba molecular",
           "Del tejido al informe: cómo trabaja un servicio de anatomía patológica",
-          "Citología y cribado",
+          "Citología y cribado: buscar células anómalas antes de que haya síntomas",
           "Errores preanalíticos: la muestra antes del análisis"
         ],
         "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176",
@@ -3250,7 +3250,7 @@ export const planStem = [
           "Estudios de cohortes, de casos y controles y transversales",
           "Ensayo aleatorizado: por qué el azar protege de los sesgos",
           "Sesgo, confusión y azar: tres explicaciones alternativas",
-          "Asociación y causalidad",
+          "Asociación y causalidad: criterios para pasar de una a otra",
           "Vigilancia epidemiológica: de la notificación a la acción",
           "Investigación de un brote: los pasos, con un caso ficticio",
           "Cribado poblacional: cuándo beneficia y cuándo no"
@@ -3433,7 +3433,7 @@ export const planStem = [
         ],
         "cursos": [
           "Principios de la bioética: autonomía, beneficencia, no maleficencia y justicia",
-          "Consentimiento informado",
+          "Consentimiento informado: qué exige y por qué",
           "Confidencialidad y protección de los datos de salud",
           "Ética del final de la vida",
           "Ética de la investigación con seres humanos: de Núremberg a los comités de ética",
@@ -3495,7 +3495,7 @@ export const planStem = [
           "Higiene, movilización y prevención de úlceras por presión",
           "Administración segura de medicamentos: principios y cálculo de dosis con casos ficticios",
           "Prevención de infecciones en los cuidados",
-          "Cuidado de heridas",
+          "Cuidado de heridas: valorar, limpiar y proteger",
           "Cuidados al final de la vida",
           "Educación para la salud desde la enfermería",
           "Historia y ética de la enfermería"
@@ -3525,7 +3525,7 @@ export const planStem = [
           "Enfermería geriátrica: cuidados de la persona mayor",
           "Enfermería de salud mental",
           "Enfermería familiar y comunitaria",
-          "Enfermería del trabajo",
+          "Enfermería del trabajo: salud de las personas en su puesto",
           "Cuidados médico-quirúrgicos: antes, durante y después de una operación"
         ],
         "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176",
@@ -3758,7 +3758,7 @@ export const planStem = [
           "Trastornos del habla, del lenguaje y de la comunicación: clasificación",
           "Afasia: el lenguaje tras una lesión cerebral",
           "Trastornos de la voz",
-          "Deglución y disfagia",
+          "Deglución y disfagia: tragar con seguridad",
           "Audición y lenguaje: pérdida auditiva y comunicación",
           "Evaluación e intervención logopédica: principios"
         ],
