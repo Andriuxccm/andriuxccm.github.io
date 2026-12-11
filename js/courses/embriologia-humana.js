@@ -76,7 +76,7 @@ export default {
             {
               "type": "explain",
               "title": "Una sola entrada",
-              "body": "En la trompa, el ovocito está protegido por dos envolturas. La externa es la corona radiada, una capa de células pequeñas que lo acompañan desde el ovario. Debajo está la zona pelúcida, un anillo grueso y transparente de glucoproteínas. Cuando un espermatozoide se une a la zona pelúcida, libera las enzimas que lleva en una bolsa de la cabeza llamada acrosoma; esa liberación es la reacción acrosómica y abre un camino a través del anillo. Hacen falta muchos espermatozoides para despejar las envolturas, pero solo uno fusiona su membrana con la del ovocito. En cuanto lo hace, el ovocito se cierra en dos tiempos: un cambio eléctrico casi instantáneo de su membrana, que dura alrededor de un minuto, y después una reacción más lenta que destruye los puntos de unión de la zona pelúcida y la endurece. La entrada de más de un espermatozoide se llama polispermia, y el cierre existe para evitarla: con dos espermatozoides habría tres juegos de cromosomas (69), una dotación con la que el desarrollo no puede continuar con normalidad. Comprobación: si un esquema muestra un ovocito fecundado con tres núcleos pequeños en lugar de dos, representa una polispermia."
+              "body": "En la trompa, el ovocito está protegido por dos envolturas. La externa es la corona radiada, una capa de células pequeñas que lo acompañan desde el ovario. Debajo está la zona pelúcida, un anillo grueso y transparente de glucoproteínas. Cuando un espermatozoide se une a la zona pelúcida, libera las enzimas que lleva en una bolsa de la cabeza llamada acrosoma; esa liberación es la reacción acrosómica y abre un camino a través del anillo. Hacen falta muchos espermatozoides para despejar las envolturas, pero solo uno fusiona su membrana con la del ovocito. En cuanto lo hace, el ovocito se cierra al paso de los demás. El cierre mejor establecido en la especie humana es una reacción que destruye los puntos de unión de la zona pelúcida y la endurece. El manual consultado describe además, antes de ella, un cambio eléctrico casi instantáneo de la membrana, de alrededor de un minuto; ese cierre rápido está bien demostrado en erizos de mar y anfibios, y en mamíferos se discute. La entrada de más de un espermatozoide se llama polispermia, y el cierre existe para evitarla: con dos espermatozoides habría tres juegos de cromosomas (69), una dotación con la que el desarrollo no puede continuar con normalidad. Comprobación: si un esquema muestra un ovocito fecundado con tres núcleos pequeños en lugar de dos, representa una polispermia."
             },
             {
               "type": "explain",
@@ -148,7 +148,7 @@ export default {
           "recap": [
             "Los gametos humanos son haploides (23 cromosomas); el cigoto es diploide (46).",
             "La fecundación ocurre normalmente en el tramo distal de la trompa uterina, dentro de una ventana corta: ovocito viable unas 24 horas tras la ovulación, espermatozoides de 3 a 5 días.",
-            "Solo un espermatozoide se fusiona con el ovocito; dos cierres sucesivos evitan la polispermia.",
+            "Solo un espermatozoide se fusiona con el ovocito; tras la fusión, el ovocito se cierra, sobre todo modificando la zona pelúcida, y así evita la polispermia.",
             "Con la entrada del espermatozoide, el ovocito completa su segunda división meiótica; los dos pronúcleos reúnen sus cromosomas y forman el cigoto.",
             "Edad gestacional ≈ edad posfecundación + 2 semanas; toda cifra de tiempo debe decir qué reloj usa."
           ],
@@ -292,7 +292,7 @@ export default {
             {
               "type": "explain",
               "title": "La primera semana en los dos relojes",
-              "body": "Todos los plazos anteriores están en edad posfecundación. Para leer un folleto clínico hay que sumar unas 2 semanas, como se vio en la primera lección. El día 0 posfecundación equivale al día 14 de edad gestacional; los días 3 a 4 (mórula), a los días 17 a 18; el día 5 (blastocisto y eclosión), al día 19. Toda la primera semana posfecundación cae, por tanto, en la tercera semana gestacional (días 15 a 21). Por eso un folleto clínico puede situar la fecundación «en la semana 3» sin contradecir a un libro de embriología que la sitúa en el día 0. Comprobación: toma cualquier día posfecundación de esta lección, súmale 14 y verifica que el resultado está entre 15 y 21."
+              "body": "Todos los plazos anteriores están en edad posfecundación. Para leer un folleto clínico hay que sumar unas 2 semanas, como se vio en la primera lección. El día 0 posfecundación equivale al día 14 de edad gestacional; los días 3 a 4 (mórula), a los días 17 a 18; el día 5 (blastocisto y eclosión), al día 19. Toda la primera semana posfecundación cae, por tanto, en la tercera semana gestacional (días 15 a 21). Por eso un folleto clínico puede situar la fecundación «en la semana 3» sin contradecir a un libro de embriología que la sitúa en el día 0. Comprobación: toma cualquier día posfecundación del 1 al 7, súmale 14 y verifica que el resultado está entre 15 y 21; el día 0, el instante de la fecundación, coincide con el final del día 14."
             },
             {
               "type": "explain",
