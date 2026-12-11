@@ -1,3 +1,4 @@
+import { planStem } from './topics/plan-stem.js';
 import { lecturasDelCurso } from './topics/referencias-del-curso.js';
 import { cobertura } from './topics/cobertura.js';
 import { conceptos } from './topics/conceptos.js';
@@ -269,13 +270,24 @@ function materiaCatalog(params = new URLSearchParams(), preview = false) {
 }
 
 export function temarioPage(params = new URLSearchParams(), path = paths.temario()) {
+  if(params.get('plan')==='stem') {
+    const body=h('main.page-enter.section',h('div.wrap',
+      h('a.back-link',{href:paths.temario()},'Volver al catálogo'),
+      h('h1','Plan de ampliación STEM'),
+      h('p.section-sub','Temas propuestos para desarrollar. Abre una rama para consultar sus cursos previstos, los conocimientos previos y la fuente del programa.'),
+      planStem.map(area=>h('section.materia-section',h('h2',area.nombre),
+        area.ramas.map(r=>h('details',h('summary',r.nombre),
+          r.prerrequisitos.length ? h('p','Conocimientos previos: '+r.prerrequisitos.join(', ')) : null,
+          h('ul',r.cursos.map(c=>h('li',c))),h('a.back-link',{href:r.fuente},'Consultar la fuente de esta rama')))))));
+    return {head:{title:'Plan de ampliación STEM · Argon Learning',description:'Ramas y cursos previstos.',path},body:[header('courses'),body,footer()],mount:toTop};
+  }
   const stage=params.get('etapa');
   const area=areasStem.find(a=>a.id===params.get('area'));
   return {head:{title:(area?.nombre || 'Cursos por materia')+' · Argon Learning',description:'Cursos de matemáticas y ciencias organizados por temas.',path},
     body:[header('courses'),h('main.page-enter.section',h('div.wrap',
       h('h1',stage || area?.nombre || (params.get('coleccion')==='ramas' ? 'Cursos de ramas y especialidades' : 'Cursos por materia')),area ? null : h('a.btn.btn-secondary',{href:paths.temario()+'?explorar=1'},'Explorar ramas de matemáticas y física'),
       area ? null : h('p.section-sub',h('a.back-link',{href:stage?path:paths.temario()+'?programa=1'},stage?'Todas las materias':'Consultar el programa y los exámenes por etapa')),
-      materiaCatalog(params))),footer()],mount:toTop};
+      h('p',h('a.back-link',{href:paths.temario()+'?plan=stem'},'Consultar el plan de ampliación STEM')),materiaCatalog(params))),footer()],mount:toTop};
 }
 
 export function programaPage(initialStage = '') {
@@ -612,7 +624,7 @@ export function ramasPage(params=new URLSearchParams()) {
       h('a.back-link',{href:paths.temario()},'Todos los cursos'),
       h('h1','Ramas de matemáticas y física'),
       h('p',h('a.back-link',{href:paths.temario()+'?coleccion=ramas'},'Ver la colección de ramas y especialidades')),
-      materiaCatalog(params))),footer()],
+      h('p',h('a.back-link',{href:paths.temario()+'?plan=stem'},'Consultar el plan de ampliación STEM')),materiaCatalog(params))),footer()],
     mount:toTop
   };
 }

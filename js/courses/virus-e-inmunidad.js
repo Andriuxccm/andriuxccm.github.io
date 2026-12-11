@@ -580,8 +580,8 @@ export default {
                 "solucion": "Una molécula, a menudo una proteína de la superficie de un microbio, que el sistema inmunitario reconoce de forma específica y que provoca la formación de anticuerpos."
               },
               {
-                "pregunta": "¿Qué es un epítopo?",
-                "solucion": "La región pequeña de un antígeno a la que se une un anticuerpo o el receptor de un linfocito."
+                "pregunta": "¿A qué parte de una molécula reconocida por el sistema inmunitario se le da el nombre de epítopo?",
+                "solucion": "A la región pequeña del antígeno a la que se une un anticuerpo o el receptor de un linfocito. Un mismo antígeno puede tener varios."
               },
               {
                 "pregunta": "¿Cuántas cadenas forman un anticuerpo en Y y cuántos sitios de unión al antígeno tiene?",
